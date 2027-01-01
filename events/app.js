@@ -5,11 +5,11 @@ const app = Vue.createApp({
     };
   },
   methods: {
-    increment() {
-      this.counter++;
+    increment(num = 1) {
+      this.counter += num;
     },
-    decrement() {
-      this.counter > 0 ? this.counter-- : 0;
+    decrement(num = 1) {
+      this.counter > 0 ? this.counter  -= num : 0;
     }
   }
 });
