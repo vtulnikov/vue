@@ -5,6 +5,9 @@ const app = Vue.createApp({
     };
   },
   methods: {
+    increment() {
+      this.counter++;
+    },
     decrement() {
       this.counter > 0 ? this.counter-- : 0;
     }
