@@ -2,7 +2,7 @@ const app = Vue.createApp({
     data() {
         return {
             courseGoalA: 'Finish the course',
-            courseGoalB: 'Master Vue and create great apps',
+            courseGoalB: '<h3>Master Vue and create great apps</h3>',
             vueLink: 'https://vuejs.org',
         }
     },
