@@ -12,8 +12,8 @@ const app = Vue.createApp({
     decrement(num = 1) {
       this.counter > 0 ? this.counter  -= num : 0;
     },
-    setName(e) {
-      this.name = e.target.value;
+    setName(e, surname) {
+      this.name = e.target.value + ' ' + surname;
     }
   }
 });

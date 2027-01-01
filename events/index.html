@@ -21,7 +21,7 @@
       <button @click="increment(5)">Add 5</button>
       <button v-on:click="decrement(5)">Reduce 5</button>
       <p>Result: {{ counter }}</p>
-      <input type="text" v-on:input="setName">
+      <input type="text" v-on:input="setName($event, 'Фамилия')">
       <p>Введите имя: {{name}}</p>
     </section>
   </body>
