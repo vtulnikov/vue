@@ -2,6 +2,7 @@ const app = Vue.createApp({
   data() {
     return {
       counter: 0,
+      name:'',
     };
   },
   methods: {
@@ -10,6 +11,9 @@ const app = Vue.createApp({
     },
     decrement(num = 1) {
       this.counter > 0 ? this.counter  -= num : 0;
+    },
+    setName(e) {
+      this.name = e.target.value;
     }
   }
 });
